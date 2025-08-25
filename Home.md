@@ -10,10 +10,13 @@ It provides setup instructions, current features, and future work for the next g
 - [Frontend (Current State)](./Frontend-Implmetations)
 - [Backend (Future Work)](./Backend-(Future-Work))
 
-Contributors:\
-Nathan Theron (nathantheron) -\
-May Thazin (mtha724) -\
-Yash Ram (yram171) -\
-Taewon Yun (TYforLife) -\
-Macy Butler (mbut885) - 
+## 👥 Contributors
+
+| Name          | GitHub Handle |
+|---------------|---------------|
+| Nathan Theron | [@nathantheron](https://github.com/nathantheron) |
+| May Thazin    | [@mtha724](https://github.com/mtha724) |
+| Yash Ram      | [@yram171](https://github.com/yram171) |
+| Taewon Yun    | [@TYforLife](https://github.com/TYforLife) |
+| Macy Butler   | [@mbut885](https://github.com/mbut885) |
 
