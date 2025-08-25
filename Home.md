@@ -6,9 +6,9 @@ It provides setup instructions, current features, and future work for the next g
 
 ## 📑 Contents
 - [Project Overview](./Project-Overview)
-- [Setup Guide](./Setup-Guide)
-- [Frontend (Current State)](./Frontend)
-- [Backend (Future Work)](./Backend)
+- [Setup Guide](./Set-Up-Guidee)
+- [Frontend (Current State)](./Frontend-Implmetations)
+- [Backend (Future Work)](./Backend-(Future-Work))
 
 Contributors:\
 Nathan Theron (nathantheron) -\
