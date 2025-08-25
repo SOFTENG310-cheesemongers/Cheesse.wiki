@@ -6,7 +6,7 @@ It provides setup instructions, current features, and future work for the next g
 
 ## 📑 Contents
 - [Project Overview](./Project-Overview)
-- [Setup Guide](./Set-Up-Guidee)
+- [Setup Guide](./Set-Up-Guide)
 - [Frontend (Current State)](./Frontend-Implmetations)
 - [Backend (Future Work)](./Backend-(Future-Work))
 
