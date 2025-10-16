@@ -3,7 +3,9 @@
 - Board rendering with React.
 - Basic move validation (Referee).
 - Local play possible.
-- Start screen
+- Start screen.
+- Undo, forfeit, and redo buttons.
+- Timer tracks how long each player has left to play in total.
 
 ### Known Gaps
 - Referee does not yet support:
@@ -12,6 +14,4 @@
   - Castling
   - En Passant
   - Pawn Promotion
-- Implement time based turn switching
-- Implement undo, forfeit, and redo button
 - Fully fleshing out the starting page options
