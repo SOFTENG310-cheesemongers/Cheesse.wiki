@@ -6,6 +6,7 @@
 - Start screen.
 - Undo, forfeit, and redo buttons.
 - Timer tracks how long each player has left to play in total.
+- Match result display when the time is up/ king is captured.
 
 ### Known Gaps
 - Referee does not yet support:
