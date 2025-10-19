@@ -31,6 +31,6 @@ It provides setup instructions, current features, and future work for the next g
 | Thomas Dickson    | [@hoverth](https://github.com/hoverth) |
 | Steven Huang      | [@ABoCiDeErFoGe](https://github.com/ABoCiDeErFoGe) |
 | Brian Huang      | [@bhua74](https://github.com/bhua74) |
-| Miles Makino-Torringto      | [@Goldenking918](https://github.com/Goldenking918) |
+| Miles Makino-Torrington      | [@Goldenking918](https://github.com/Goldenking918) |
 | Hunter Roberts      | [@hunter-roberts](https://github.com/hunter-roberts) |
 
