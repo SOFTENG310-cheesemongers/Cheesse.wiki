@@ -4,15 +4,15 @@ Welcome! 👋
 This wiki documents the Chess project developed for SOFTENG 310.  
 It provides setup instructions, current features, and future work for the next group.
 
-## 📑 Contents
+# 📑 Contents
 - [Project Overview](./Project-Overview)
 - [Setup Guide](./Set-Up-Guide)
 - [Frontend (Current State)](./Frontend-Implmetations)
 - [Backend (Future Work)](./Backend-(Future-Work))
 
-## 👥 Contributors
+# 👥 Contributors
 
-### A1
+## A1
 
 | Name          | GitHub Handle |
 |---------------|---------------|
@@ -23,7 +23,7 @@ It provides setup instructions, current features, and future work for the next g
 | Macy Butler   | [@mbut885](https://github.com/mbut885) |
 
 
-### A2
+## A2
 
 | Name          | GitHub Handle |
 |---------------|---------------|
@@ -33,4 +33,11 @@ It provides setup instructions, current features, and future work for the next g
 | Brian Huang      | [@bhua74](https://github.com/bhua74) |
 | Miles Makino-Torrington      | [@Goldenking918](https://github.com/Goldenking918) |
 | Hunter Roberts      | [@hunter-roberts](https://github.com/hunter-roberts) |
+
+### Refactors
+
+To validate chess moves, we changed from checking if an individual move is valid in `Referee.ts`, to creating a list of valid moves which a piece can do, using `MoveCalculator.ts`.
+
+By having a list of valid moves for any given piece, it makes it much easier to implement different moving mechanics. Only checking if a move is valid makes it very difficult to show visually what moves are valid. By generating a list of possible moves, it not only allows for very quick checking of if a move is valid, it also makes it easy to implement visual cues such as those in popular online chess websites.
+
 
