@@ -32,5 +32,5 @@ It provides setup instructions, current features, and future work for the next g
 | Steven Huang      | [@ABoCiDeErFoGe](https://github.com/ABoCiDeErFoGe) |
 | Brian Huang      | [@bhua74](https://github.com/bhua74) |
 | Miles Makino-Torringto      | [@Goldenking918](https://github.com/Goldenking918) |
-| Hunter Roberts      | [@](https://github.com/hunter-roberts) |
+| Hunter Roberts      | [@hunter-roberts](https://github.com/hunter-roberts) |
 
