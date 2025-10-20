@@ -7,8 +7,8 @@ It provides setup instructions, current features, and future work for the next g
 # 📑 Contents
 - [Project Overview](./Project-Overview)
 - [Setup Guide](./Set-Up-Guide)
-- [Frontend (Current State)](./Frontend-Implmetations)
-- [Backend (Future Work)](./Backend-(Future-Work))
+- [Frontend (Current State)](./Frontend-Implemetations)
+- [Backend (Current State)](./Backend-Implementations)
 
 # 👥 Contributors
 
