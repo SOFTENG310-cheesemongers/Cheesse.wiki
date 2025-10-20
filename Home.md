@@ -40,7 +40,9 @@ To validate chess moves, we changed from checking if an individual move is valid
 
 By having a list of valid moves for any given piece, it makes it much easier to implement different moving mechanics. Only checking if a move is valid makes creating different moving mechanics (e.g. click to select and move) very difficult. By generating a list of possible moves, it not only allows for very quick checking of if a move is valid, it also makes it easy to implement selection visual cues like those in online chess websites.
 
-Maintaining and updating this new functionality is also much easier. Since the list of valid moves are created based on a piece's position, 
+Maintaining and updating this new functionality is also much easier. Since the list of valid moves are created based on a piece's position, it would be easy add new functionality that are based on moves.
+
+For example, if functionality for checks and checkmating were to be added, it would be easy to see what pieces attack the opponent king, and what pieces can defend it. This would simply be done by iterating through the list of pieces, then seeing what pieces have the king's tile in their valid moves list, and then checking what pieces can block those lists from including the king's tile.
 
 #### Use of Game Context
 In the initial codebase, a file named ChessStore.tsx was created but never utilized. This file was originally intended to serve as the game context, managing global variables and state toggles.
