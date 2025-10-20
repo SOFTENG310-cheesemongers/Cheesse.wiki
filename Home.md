@@ -40,4 +40,4 @@ To validate chess moves, we changed from checking if an individual move is valid
 
 By having a list of valid moves for any given piece, it makes it much easier to implement different moving mechanics. Only checking if a move is valid makes creating different moving mechanics (e.g. click to select and move) very difficult. By generating a list of possible moves, it not only allows for very quick checking of if a move is valid, it also makes it easy to implement selection visual cues like those in online chess websites.
 
-
+Maintaining and updating this new functionality is also much easier. Since the list of valid moves are created based on a piece's position, 
