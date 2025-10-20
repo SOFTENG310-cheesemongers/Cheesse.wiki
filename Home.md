@@ -25,14 +25,14 @@ It provides setup instructions, current features, and future work for the next g
 
 ## A2
 
-| Name          | GitHub Handle |
-|---------------|---------------|
-| Aref Osman    | [@aref-osman](https://github.com/aref-osman) |
-| Thomas Dickson    | [@hoverth](https://github.com/hoverth) |
-| Steven Huang      | [@ABoCiDeErFoGe](https://github.com/ABoCiDeErFoGe) |
-| Brian Huang      | [@bhua74](https://github.com/bhua74) |
-| Miles Makino-Torrington      | [@Goldenking918](https://github.com/Goldenking918) |
-| Hunter Roberts      | [@hunter-roberts](https://github.com/hunter-roberts) |
+| Name          | GitHub Handle | Contribution In A2 |
+|---------------|---------------| -------------------|
+| Aref Osman    | [@aref-osman](https://github.com/aref-osman) |  |
+| Thomas Dickson    | [@hoverth](https://github.com/hoverth) |  |
+| Steven Huang      | [@ABoCiDeErFoGe](https://github.com/ABoCiDeErFoGe) | Implementation of Timer, Adding Game Context |
+| Brian Huang      | [@bhua74](https://github.com/bhua74) |  |
+| Miles Makino-Torrington      | [@Goldenking918](https://github.com/Goldenking918) |  |
+| Hunter Roberts      | [@hunter-roberts](https://github.com/hunter-roberts) |  |
 
 ### Refactors
 #### Move validation
