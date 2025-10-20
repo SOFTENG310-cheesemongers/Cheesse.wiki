@@ -32,7 +32,7 @@ It provides setup instructions, current features, and future work for the next g
 | Steven Huang      | [@ABoCiDeErFoGe](https://github.com/ABoCiDeErFoGe) | Implementation of Timer, Adding Game Context, Implementation of In-Game Menu |
 | Brian Huang      | [@bhua74](https://github.com/bhua74) | Implementation of new piece moving mechanics, and valid move calculations |
 | Miles Makino-Torrington      | [@Goldenking918](https://github.com/Goldenking918) |  |
-| Hunter Roberts      | [@hunter-roberts](https://github.com/hunter-roberts) | Backend, Online Multiplayer, Backend Docker Containerisation |
+| Hunter Roberts      | [@hunter-roberts](https://github.com/hunter-roberts) | Added the Backend, Online Multiplayer, and Backend Docker Containerisation |
 
 ### Refactors
 #### Move validation
