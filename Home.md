@@ -28,7 +28,7 @@ It provides setup instructions, current features, and future work for the next g
 | Name          | GitHub Handle | Contribution In A2 |
 |---------------|---------------| -------------------|
 | Aref Osman    | [@aref-osman](https://github.com/aref-osman) |  |
-| Thomas Dickson    | [@hoverth](https://github.com/hoverth) |  |
+| Thomas Dickson    | [@hoverth](https://github.com/hoverth) | Refactor & Cleaning up, Implementing Docker Containerisation |
 | Steven Huang      | [@ABoCiDeErFoGe](https://github.com/ABoCiDeErFoGe) | Implementation of Timer, Adding Game Context |
 | Brian Huang      | [@bhua74](https://github.com/bhua74) |  |
 | Miles Makino-Torrington      | [@Goldenking918](https://github.com/Goldenking918) |  |
