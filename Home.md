@@ -35,9 +35,16 @@ It provides setup instructions, current features, and future work for the next g
 | Hunter Roberts      | [@hunter-roberts](https://github.com/hunter-roberts) |
 
 ### Refactors
-
+#### Move validation
 To validate chess moves, we changed from checking if an individual move is valid in `Referee.ts`, to creating a list of valid moves which a piece can do, using `MoveCalculator.ts`.
 
 By having a list of valid moves for any given piece, it makes it much easier to implement different moving mechanics. Only checking if a move is valid makes creating different moving mechanics (e.g. click to select and move) very difficult. By generating a list of possible moves, it not only allows for very quick checking of if a move is valid, it also makes it easy to implement selection visual cues like those in online chess websites.
 
 Maintaining and updating this new functionality is also much easier. Since the list of valid moves are created based on a piece's position, 
+
+#### Use of Game Context
+In the initial codebase, a file named ChessStore.tsx was created but never utilized. This file was originally intended to serve as the game context, managing global variables and state toggles.
+
+To improve the maintainability and extensibility of the project, the game context has now been properly integrated into the application. Specifically, the turn state is stored as a global variable within the context, rather than being validated locally in each component. In addition to the turn variable, other state toggles have also been moved into the context. This allows components to conveniently access and update shared states without redundant logic, while ensuring that any state changes are automatically reflected on the frontend.
+
+Looking forward, this structure will simplify the implementation of new features, as the logic for turn computation and state management no longer needs to be redefined within individual components. 
