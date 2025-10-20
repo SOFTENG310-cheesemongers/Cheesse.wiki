@@ -38,6 +38,6 @@ It provides setup instructions, current features, and future work for the next g
 
 To validate chess moves, we changed from checking if an individual move is valid in `Referee.ts`, to creating a list of valid moves which a piece can do, using `MoveCalculator.ts`.
 
-By having a list of valid moves for any given piece, it makes it much easier to implement different moving mechanics. Only checking if a move is valid makes it very difficult to show visually what moves are valid. By generating a list of possible moves, it not only allows for very quick checking of if a move is valid, it also makes it easy to implement visual cues such as those in popular online chess websites.
+By having a list of valid moves for any given piece, it makes it much easier to implement different moving mechanics. Only checking if a move is valid makes creating different moving mechanics (e.g. click to select and move) very difficult. By generating a list of possible moves, it not only allows for very quick checking of if a move is valid, it also makes it easy to implement selection visual cues like those in online chess websites.
 
 
