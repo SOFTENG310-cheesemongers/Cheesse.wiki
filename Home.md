@@ -27,7 +27,7 @@ It provides setup instructions, current features, and future work for the next g
 
 | Name          | GitHub Handle | Contribution In A2 |
 |---------------|---------------| -------------------|
-| Aref Osman    | [@aref-osman](https://github.com/aref-osman) |  |
+| Aref Osman    | [@aref-osman](https://github.com/aref-osman) | Reformat of Main Menu, New Asset Generation and Co-Implementing Docker Containerisation |
 | Thomas Dickson    | [@hoverth](https://github.com/hoverth) | Refactor & Cleaning up, Implementing Docker Containerisation |
 | Steven Huang      | [@ABoCiDeErFoGe](https://github.com/ABoCiDeErFoGe) | Implementation of Timer, Adding Game Context, Implementation of In-Game Menu |
 | Brian Huang      | [@bhua74](https://github.com/bhua74) | Implementation of new piece moving mechanics, and valid move calculations |
